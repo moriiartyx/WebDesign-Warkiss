@@ -4,7 +4,7 @@
     "name": "Essential Cream Hoodie",
     "category": "Wear",
     "description": "Minimalist cropped cream hoodie with an oversized fit, soft fabric and adjustable drawstrings.",
-    "price": null,
+    "price": 99,
     "image": "/images/products/cream-hoodie.jpg",
     "alt": "Cream oversized cropped hoodie"
   },
@@ -13,7 +13,7 @@
     "name": "Classic Black Hoodie",
     "category": "Wear",
     "description": "Black oversized cropped hoodie featuring a subtle white chest graphic, kangaroo pocket and soft fabric.",
-    "price": null,
+    "price": 99,
     "image": "/images/products/black-hoodie.jpg",
     "alt": "Black hoodie with white chest graphic"
   },
@@ -22,7 +22,7 @@
     "name": "Vintage Grey Hoodie",
     "category": "Wear",
     "description": "Vintage-style grey cropped hoodie with a dark red chest emblem, oversized sleeves and a relaxed fit.",
-    "price": null,
+    "price": 99,
     "image": "/images/products/taupe-hoodie.jpg",
     "alt": "Vintage grey hoodie with red emblem"
   },
@@ -31,7 +31,7 @@
     "name": "Pink Futuristic Sunglasses",
     "category": "Eyewear",
     "description": "Statement pink wraparound sunglasses with translucent frames and rose-tinted lenses.",
-    "price": null,
+    "price": 49,
     "image": "/images/products/pink-sunglasses.jpg",
     "alt": "Pink futuristic wraparound sunglasses"
   },
@@ -40,7 +40,7 @@
     "name": "Vintage Ornate Sunglasses",
     "category": "Eyewear",
     "description": "Elegant vintage-inspired sunglasses with decorative silver frames and purple gradient lenses.",
-    "price": null,
+    "price": 65,
     "image": "/images/products/ornate-sunglasses.jpg",
     "alt": "Silver ornate sunglasses with purple lenses"
   },
@@ -49,7 +49,7 @@
     "name": "Black Oval Sunglasses",
     "category": "Eyewear",
     "description": "Classic black oval sunglasses with glossy frames and dark tinted lenses.",
-    "price": null,
+    "price": 45,
     "image": "/images/products/black-sunglasses.jpg",
     "alt": "Black oval sunglasses"
   },
@@ -58,7 +58,7 @@
     "name": "Pink Vintage Shoulder Bag",
     "category": "Handbags",
     "description": "Dusty pink vintage-inspired handbag with double handles, silver hardware and multiple decorative details.",
-    "price": null,
+    "price": 75,
     "image": "/images/products/pink-handbag.jpg",
     "alt": "Dusty pink vintage handbag"
   },
@@ -67,7 +67,7 @@
     "name": "Black Patent Shoulder Bag",
     "category": "Handbags",
     "description": "Glossy black shoulder bag with a structured silhouette, adjustable strap and statement silver buckle.",
-    "price": null,
+    "price": 65,
     "image": "/images/products/black-handbag.jpg",
     "alt": "Black glossy shoulder bag with silver buckle"
   },
@@ -76,7 +76,7 @@
     "name": "Grey Vintage Handbag",
     "category": "Handbags",
     "description": "Light grey vintage-style handbag with a distressed leather finish, rounded handles and silver hardware.",
-    "price": null,
+    "price": 75,
     "image": "/images/products/grey-handbag.jpg",
     "alt": "Light grey vintage handbag"
   }
