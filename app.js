@@ -40,6 +40,8 @@ app.set('views',  'views');
 // where to find static files - css, images, js
 
 app.use(express.static('public'));
+// lets Express read the data sent by HTML forms (req.body)
+app.use(express.urlencoded({ extended: true }));
 
 // home page or home route
 app.get('/', (req, res) => {
@@ -111,6 +113,35 @@ app.get('/checkout', (req, res) => {
   const state = { cart: true };
   const head = { title: 'Checkout' };
   res.render('checkout', { state, head });
+});
+
+// login page
+app.get('/login', (req, res) => {
+    const state = { login: true };
+    const head = { title: 'Login' };
+    res.render('login', { state, head });
+});
+
+// form submitted - this is a prototype, so nothing is checked or saved
+app.post('/login', (req, res) => {
+    const state = { login: true };
+    const head = { title: 'Login' };
+    const message = `Welcome back, ${req.body.email}! (Prototype: no real login.)`;
+    res.render('login', { state, head, message });
+});
+
+// register page
+app.get('/register', (req, res) => {
+    const state = { register: true };
+    const head = { title: 'Register' };
+    res.render('register', { state, head });
+});
+
+app.post('/register', (req, res) => {
+    const state = { register: true };
+    const head = { title: 'Register' };
+    const message = `Account created for ${req.body.name}. (Prototype: nothing is saved.)`;
+    res.render('register', { state, head, message });
 });
 
 
