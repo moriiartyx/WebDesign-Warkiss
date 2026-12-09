@@ -45,9 +45,9 @@ app.use(express.static('public'));
 app.get('/', (req, res) => {
 
   // set active for navigation
-  state={home:true}
+  const state={home:true}
   // set specifics for <head>
-  head={title: "Home"}
+  const head={title: "Home"}
   // pass object to to render in "index"
   res.render('index', {state, head});
   // send this to terminal where node app is running
@@ -57,16 +57,16 @@ app.get('/', (req, res) => {
 
 // contact route
 app.get('/contact', (req, res) => {
-    state={contact : true}
-    head={title:"Contact"}
+    const state={contact : true}
+    const head={title:"Contact"}
     res.render('contact', { state, head});
     console.log('contact')
 });
 
 // story route
 app.get('/story', (req, res) => {
-    state = { story: true }
-    head = { title: "Story" }
+    const state = { story: true }
+    const head = { title: "Story" }
     res.render('story', { state, head });
     console.log('story')
 });
@@ -93,8 +93,7 @@ app.get('/product/:id', (req, res) => {
     return res.status(404).render('404', { head });
   }
 
- // const state = { shop: true };
- const state = {}
+ const state = { shop: true };
   const head = { title: product.name };
   res.render('product', { state, head, product });
 });
@@ -141,4 +140,11 @@ app.listen(PORT, (error) => {
   }
 
   console.log(`Server is running on http://localhost:${PORT}`);
+});
+
+// any other URL - show the 404 page
+// this must come after all other routes
+app.use((req, res) => {
+    const head = { title: 'Page not found' };
+    res.status(404).render('404', { head });
 });
