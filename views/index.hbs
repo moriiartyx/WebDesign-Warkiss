@@ -1,7 +1,58 @@
 <main class="my-4">
-    <section class="hero">
-        <h1>Simple style for every day</h1>
-        <p class="lead">Bags, glasses and clothes chosen for comfort and clean design.</p>
-        <a href="/shop" class="btn btn-dark btn-lg">Shop now</a>
+    <section class="text-center my-4">
+        <img src="/images/hero.jpg" alt="WAR KISS: a drawing of a person with glasses in a black t-shirt" class="img-fluid" width="700" height="800">
+        <p>Chance to wear piece of art</p>
+        <p class="mt-3"><a href="/shop" class="link-dark fs-5">Shop now</a></p>
     </section>
-</main>
+
+        <section class="collection" aria-labelledby="collection-title">
+            <h1 id="collection-title">New collection</h1>
+            <div class="row g-3">
+                {{#each featured}}
+                <div class="col-6 col-lg-3">
+                    <article class="card h-100">
+                        <img src="{{image}}" alt="{{alt}}" class="card-img-top img-fluid">
+                        <div class="card-body d-flex flex-column">
+                            <h2 class="h6 card-title">
+                                <a href="/product/{{id}}" class="text-decoration-none text-reset">{{name}}</a>
+                            </h2>
+                            <p class="card-text fw-bold">{{euro price}}</p>
+                            <button type="button" class="btn btn-outline-dark mt-auto" data-add-to-cart="{{id}}">Add to cart</button>
+                            <p data-cart-message aria-live="polite" class="small mt-2 mb-0"></p>
+                        </div>
+                    </article>
+                </div>
+                {{/each}}
+            </div>
+        </section>
+
+        <section class="my-5" aria-labelledby="story-title">
+            <h2 id="story-title">Our story</h2>
+            <p>WARKISS is made for people who carry their own rhythm. From lived-in matte leather bags and sunglasses to hoodies, everyday clothing, and little surprises in between, every piece is crafted by hand with care and feeling. Soft tones, street-style ease, and quiet affection woven into things made to feel yours from day one.</p>
+            <a href="/story">More &rarr;</a>
+        </section>
+
+        <section class="my-5" aria-labelledby="news-title">
+            <h2 id="news-title">Stay in touch</h2>
+            <form id="newsletter-form" class="row g-2">
+                <div class="col-12 col-sm-8 col-md-6">
+                    <label for="newsletter-email" class="form-label visually-hidden">Email</label>
+                    <input type="email" id="newsletter-email" class="form-control" placeholder="Email" required autocomplete="email">
+                </div>
+                <div class="col-auto">
+                    <button type="submit" class="btn btn-secondary">Subscribe</button>
+                </div>
+            </form>
+            <p id="newsletter-message" class="text-success d-none" role="status">Thank you for subscribing!</p>
+        </section>
+
+    </main>
+
+    <script>
+  // when the newsletter form is sent: do not reload the page, hide the form and show the thank-you text
+  document.getElementById('newsletter-form').addEventListener('submit', (event) => {
+    event.preventDefault();
+    event.target.classList.add('d-none');
+    document.getElementById('newsletter-message').classList.remove('d-none');
+  });
+    </script>

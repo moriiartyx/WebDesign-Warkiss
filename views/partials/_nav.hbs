@@ -1,6 +1,6 @@
 <nav class="navbar navbar-expand-lg">
     <div class="container">
-        <a class="navbar-brand" href="/">My Shop</a>
+        <a class="navbar-brand" class="nav-link {{#if state.home}}active{{/if}}" href="/"><img src="/images/logo.png" alt="WAR KISS" height="50"></a>
         <button class="navbar-toggler" type="button"
                 data-bs-toggle="collapse" data-bs-target="#mainNav"
                 aria-controls="mainNav" aria-expanded="false"
@@ -9,7 +9,6 @@
         </button>
         <div class="collapse navbar-collapse" id="mainNav">
             <ul class="navbar-nav ms-auto">
-                <li class="nav-item"><a class="nav-link {{#if state.home}}active{{/if}}" href="/">Home</a></li>
                 <li class="nav-item"><a class="nav-link {{#if state.shop}}active{{/if}}" href="/shop">Shop</a></li>
                 <li class="nav-item"><a class="nav-link {{#if state.story}}active{{/if}}" href="/story">About Us</a></li>
                 <li class="nav-item"><a class="nav-link {{#if state.contact}}active{{/if}}" href="/contact">Contact</a></li>

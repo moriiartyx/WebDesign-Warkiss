@@ -43,18 +43,13 @@ app.use(express.static('public'));
 // lets Express read the data sent by HTML forms (req.body)
 app.use(express.urlencoded({ extended: true }));
 
-// home page or home route
+// home page 
 app.get('/', (req, res) => {
-
-  // set active for navigation
-  const state={home:true}
-  // set specifics for <head>
-  const head={title: "Home"}
-  // pass object to to render in "index"
-  res.render('index', {state, head});
-  // send this to terminal where node app is running
-  console.log('home')
-
+    const state = { home: true };
+    const head = { title: 'Home' };
+    // the first 4 products are shown in the "New collection" block
+    const featured = products.slice(0, 4);
+    res.render('index', { state, head, featured });
 });
 
 // contact route
@@ -179,3 +174,5 @@ app.use((req, res) => {
     const head = { title: 'Page not found' };
     res.status(404).render('404', { head });
 });
+
+

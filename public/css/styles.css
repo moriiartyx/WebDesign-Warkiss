@@ -1,41 +1,10 @@
-html,
-body {
-    width: 90%;
-    margin: 0 auto;
-    padding: 0px;
-}
-
-nav ul {
-    list-style: none;
-    padding-left: 0;
-}
-
-nav li {
-    display: inline;
-
-}
-
-.active {
-    color: white;
-    background-color: green;
-    padding: 0.5em;
-}
-
-nav ul li a:hover {
-    color: white;
-    background-color: rgb(100, 0, 27);
-}
-
-p {
-    color: blue;
-}
-
-/* ---------- design tokens: change a colour or font here and it changes everywhere ---------- */
+/* ---------- design tokens ---------- */
 :root {
-    --color-primary: #2b2b2b;
-    --color-bg-soft: #f6f1ec;
-    --font-heading: Georgia, "Times New Roman", serif;
-    --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    --color-primary: #111111;
+    --color-dark: #000000;
+    --color-light: #ffffff;
+    --color-soft: #f2f2f2;
+    --font-main: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     --space-md: 1rem;
     --space-lg: 3rem;
     --radius: 0.5rem;
@@ -43,19 +12,45 @@ p {
 
 /* ---------- base ---------- */
 body {
-    font-family: var(--font-body);
+    font-family: var(--font-main);
     color: var(--color-primary);
 }
 
 h1,
 h2,
 .navbar-brand {
-    font-family: var(--font-heading);
+    font-weight: 300;
+    letter-spacing: 0.02em;
 }
 
 .navbar {
-    background-color: var(--color-bg-soft);
+    background-color: var(--color-light);
+    border-bottom: 1px solid var(--color-soft);
 }
+
+/* ---------- home page: black "new collection" block ---------- */
+.collection {
+    background-color: var(--color-light);
+    color: var(--color-dark);
+    padding: var(--space-lg) var(--space-md);
+    border-radius: var(--radius);
+}
+
+    .collection h1 {
+        margin-bottom: var(--space-md);
+    }
+
+
+
+
+
+
+
+
+
+
+
+
 
 /* ---------- home page ---------- */
 .hero {
@@ -69,12 +64,22 @@ h2,
         font-size: clamp(2rem, 6vw, 3.5rem);
     }
 
+
 /* ---------- footer ---------- */
-footer {
-    background-color: var(--color-bg-soft);
-    padding: var(--space-md);
+.footer-dark {
+    background-color: var(--color-dark);
+    color: var(--color-light);
+    padding: var(--space-lg) 0 var(--space-md);
     margin-top: var(--space-lg);
-    text-align: center;
+}
+
+    .footer-dark a {
+        color: var(--color-light);
+    }
+
+/* turns the black logo white */
+.footer-logo {
+    filter: invert(1);
 }
 
 
